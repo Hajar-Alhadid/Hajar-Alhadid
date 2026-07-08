@@ -1,0 +1,53 @@
+<svg viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#251C38"/>
+      <stop offset="100%" stop-color="#38363E"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#6E5D95" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6E5D95" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="quoteGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F3F1F6"/>
+      <stop offset="100%" stop-color="#C6B8E8"/>
+    </linearGradient>
+    <radialGradient id="vignette2" cx="50%" cy="50%" r="75%">
+      <stop offset="60%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.30"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="260" rx="18" fill="url(#bg2)"/>
+  <rect width="900" height="260" rx="18" fill="url(#glow2)"/>
+
+  <!-- faint corner quotation marks -->
+  <text x="46" y="100" font-family="Georgia, serif" font-size="90" fill="#6E5D95" opacity="0.28">&#8220;</text>
+  <text x="800" y="220" font-family="Georgia, serif" font-size="90" fill="#6E5D95" opacity="0.28">&#8221;</text>
+
+  <!-- ghost HA monogram, brand watermark -->
+  <g opacity="0.08" transform="translate(810,52)">
+    <rect x="-11" y="-30" width="9" height="60" rx="2" fill="#E1DFE6"/>
+    <rect x="9" y="-30" width="9" height="60" rx="2" fill="#E1DFE6"/>
+    <line x1="34" y1="-30" x2="6" y2="30" stroke="#E1DFE6" stroke-width="9" stroke-linecap="round"/>
+    <line x1="34" y1="-30" x2="62" y2="30" stroke="#E1DFE6" stroke-width="9" stroke-linecap="round"/>
+    <rect x="-11" y="-5" width="82" height="8" fill="#251C38"/>
+  </g>
+
+  <!-- centered quote -->
+  <g font-family="Verdana, 'Segoe UI', Arial, sans-serif" text-anchor="middle">
+    <text x="450.0" y="102" font-size="30" font-weight="600" fill="url(#quoteGrad)" letter-spacing="0.5">Curious by nature, always learning,</text>
+    <text x="450.0" y="146" font-size="30" font-weight="600" fill="url(#quoteGrad)" letter-spacing="0.5">always building, always improving.</text>
+  </g>
+
+  <!-- decorative ascending accent (pure design, mirrors banner motif, no data) -->
+  <polyline points="120,236 200,228 280,219 360,208 440,196 520,182" fill="none" stroke="#83788F" stroke-width="1.6" opacity="0.5"/>
+  <circle cx="120" cy="236" r="2.6" fill="#6E5D95" opacity="0.55"/>
+<circle cx="200" cy="228" r="2.8" fill="#6E5D95" opacity="0.55"/>
+<circle cx="280" cy="219" r="3.0" fill="#6E5D95" opacity="0.55"/>
+<circle cx="360" cy="208" r="3.2" fill="#6E5D95" opacity="0.55"/>
+<circle cx="440" cy="196" r="3.4" fill="#6E5D95" opacity="0.55"/>
+<circle cx="520" cy="182" r="3.6" fill="#6E5D95" opacity="0.55"/>
+
+  <rect width="900" height="260" rx="18" fill="url(#vignette2)"/>
+</svg>

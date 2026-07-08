@@ -9,7 +9,6 @@
 ## About Me
 
 CS student. Focused on AI engineering. Growth mindset — skill over talent, always.
-Curious by nature, always learning, always building, always improving.
 
 🔭 **Right now:** deepening my grounding in AI engineering — moving from core ML theory toward applied, production-facing systems.
 
@@ -23,15 +22,8 @@ Curious by nature, always learning, always building, always improving.
 
 <br>
 
-## GitHub Stats
-
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Hajar-Alhadid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Hajar's GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hajar-Alhadid&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165"/>
-</div>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=Hajar-Alhadid&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="./philosophy_card.svg" alt="Curious by nature, always learning, always building, always improving" width="720" />
 </div>
 
 <br>
