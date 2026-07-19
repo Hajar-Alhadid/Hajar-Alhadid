@@ -8,7 +8,7 @@
 
 ## About Me
 
-🔭 **Right now:** 👋 A short introduction  
+🔭  A short introduction  
 
 🎓 Computer Science student at AUB  
 
