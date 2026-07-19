@@ -10,7 +10,11 @@
 
 CS student. Focused on AI engineering. Growth mindset — skill over talent, always.
 
-🔭 **Right now:** deepening my grounding in AI engineering — moving from core ML theory toward applied, production-facing systems.
+🔭 **Right now:** 👋 A short introduction
+🎓 Computer Science student at AUB
+🤖 Interested in AI and Machine Learning
+💻 Learning Python, Java, Git, and GitHub
+🚀 Currently participating in hackathons and building projects
 
 <br>
 
